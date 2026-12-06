@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2800&pause=900&color=5B95F5&center=true&vCenter=true&width=700&height=70&lines=Alvaro+Gomes;Desenvolvedor+Full+Stack" alt="Alvaro Gomes" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2800&pause=900&color=5B95F5&center=true&vCenter=true&width=700&height=70&lines=Alvaro+Gomes;Desenvolvedor+Back-end" alt="Alvaro Gomes" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=9BA6C4&center=true&vCenter=true&width=620&height=40&lines=Java+%7C+Spring+Boot+%7C+SQL+%7C+JavaScript;Construindo+sistemas+robustos+e+escal%C3%A1veis;%24+compilando+o+futuro..." alt="stack" />
 
@@ -20,11 +20,11 @@
 ```java
 public class Developer {
     String  nome   = "Alvaro Gomes";
-    String  cargo  = "Desenvolvedor Full Stack";
+    String  cargo  = "Desenvolvedor Back-end";
     String  local  = "Recife, PE — Brasil";
     String  foco   = "Java & Spring Boot";
     String[] stack = { "Java", "Spring", "SQL", "JavaScript" };
-    boolean openToWork = true;
+    boolean sempreAprendendo = true;
 
     public void objetivo() {
         System.out.println("compilando o futuro...");
@@ -32,10 +32,10 @@ public class Developer {
 }
 ```
 
-- <img src="assets/icons/graduation.svg" width="18" height="18" alt="" /> **Análise e Desenvolvimento de Sistemas**
-- <img src="assets/icons/briefcase.svg" width="18" height="18" alt="" /> **Desenvolvedor Full Stack** na GW Sistemas — sistemas de logística com Java 8, JSP e PostgreSQL
-- <img src="assets/icons/target.svg" width="18" height="18" alt="" /> Me especializando em **Java + Spring Boot**, com foco em boas práticas e performance
-- <img src="assets/icons/leaf.svg" width="18" height="18" alt="" /> Sempre aprendendo: **[45+ certificados](https://github.com/alvarofgomes/Certificados)** em Java, Web, Git e IA
+- <img src="assets/icons/graduation.svg" width="18" height="18" alt="" /> **Tecnólogo em Análise e Desenvolvimento de Sistemas**
+- <img src="assets/icons/briefcase.svg" width="18" height="18" alt="" /> **Desenvolvedor Júnior** na MV — sistema de gestão hospitalar, com Java, Git/GitFlow e pipelines de CI
+- <img src="assets/icons/target.svg" width="18" height="18" alt="" /> Antes: **sistema TMS** (gestão de transporte) na GW Sistemas, com Java 8/17, JSP e PostgreSQL avançado
+- <img src="assets/icons/leaf.svg" width="18" height="18" alt="" /> Sempre aprendendo: **[80 certificados](https://github.com/alvarofgomes/Certificados)** em Java, Web, Git e IA
 
 <!-- ===================== PROJETOS ===================== -->
 ## `>` Projetos em destaque
@@ -44,12 +44,12 @@ public class Developer {
 <tr>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/turtle.svg" width="22" height="22" alt="" /> Tartaruga Cometa
-Sistema de gerenciamento de entregas construído em Java Web. Cadastro de rotas e pedidos, regras de negócio no back-end e persistência em PostgreSQL.
+### <img src="assets/icons/stethoscope.svg" width="22" height="22" alt="" /> Clínica API
+API REST de agendamentos com regras de negócio reais: bloqueio de conflito de horário, validação de data e controle de status. Arquitetura em camadas com DTOs, exceções customizadas e tratador global de erros. **Coberta por testes** — unitários com JUnit e Mockito, e de integração com MockMvc.
 
-`Java` `Servlets` `JSP` `PostgreSQL`
+`Java` `Spring Boot` `PostgreSQL` `JUnit` `Swagger`
 
-[**Ver repositório →**](https://github.com/alvarofgomes/TartarugaCometa)
+[**Ver repositório →**](https://github.com/alvarofgomes/clinica-api)
 
 </td>
 <td width="50%" valign="top">
@@ -66,20 +66,20 @@ Contagem regressiva automática para a viagem da galera: a cada 12h o bot enviav
 <tr>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/link.svg" width="22" height="22" alt="" /> Dev Links
-Hub de links pessoal com tema claro/escuro persistido, fundo animado em canvas e layout responsivo.
+### <img src="assets/icons/gamepad.svg" width="22" height="22" alt="" /> DS List
+API REST de catálogo de jogos. Modela relacionamento N:N com entidade de associação e usa projection para reordenar itens dentro das listas. Rodando em container no Render, com demonstração pública.
 
-`JavaScript` `Canvas` `CSS`
+`Java` `Spring Boot` `Spring Data JPA` `PostgreSQL`
 
-[**Ver repositório →**](https://github.com/alvarofgomes/Dev_Links)
+[**Ver repositório →**](https://github.com/alvarofgomes/dslist)
 
 </td>
 <td width="50%" valign="top">
 
 ### <img src="assets/icons/browser.svg" width="22" height="22" alt="" /> Portfólio
-Site pessoal com projetos, experiência e certificados. Suporte a português e inglês, fundo animado em canvas e layout responsivo.
+Site pessoal com projetos, experiência e certificados. Bilíngue PT/EN, roteamento por rota, fundo animado em canvas e deploy automático no GitHub Pages.
 
-`TypeScript` `HTML5` `CSS3`
+`Vue 3` `TypeScript` `Vite` `GitHub Actions`
 
 [**Ver repositório →**](https://github.com/alvarofgomes/Portfolio_alvarofgomes)
 
@@ -95,15 +95,23 @@ Site pessoal com projetos, experiência e certificados. Suporte a português e i
 ![Java](https://img.shields.io/badge/Java-0C1020?style=for-the-badge&logo=openjdk&logoColor=5B95F5)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0C1020?style=for-the-badge&logo=springboot&logoColor=8B5CF6)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0C1020?style=for-the-badge&logo=postgresql&logoColor=5B95F5)
-![JavaScript](https://img.shields.io/badge/JavaScript-0C1020?style=for-the-badge&logo=javascript&logoColor=8B5CF6)
+![JUnit](https://img.shields.io/badge/JUnit-0C1020?style=for-the-badge&logo=junit5&logoColor=8B5CF6)
 ![Git](https://img.shields.io/badge/Git-0C1020?style=for-the-badge&logo=git&logoColor=5B95F5)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-0C1020?style=for-the-badge&logo=gitlab&logoColor=8B5CF6)
 
 <sub>Também já trabalhei com</sub>
 
+![JSP](https://img.shields.io/badge/JSP-0C1020?style=for-the-badge&logo=openjdk&logoColor=9BA6C4)
+![JasperReports](https://img.shields.io/badge/JasperReports-0C1020?style=for-the-badge&logoColor=9BA6C4)
+![Linux](https://img.shields.io/badge/Linux-0C1020?style=for-the-badge&logo=linux&logoColor=9BA6C4)
+![Firebase](https://img.shields.io/badge/Firebase-0C1020?style=for-the-badge&logo=firebase&logoColor=9BA6C4)
+<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-0C1020?style=for-the-badge&logo=typescript&logoColor=9BA6C4)
+![Vue.js](https://img.shields.io/badge/Vue.js-0C1020?style=for-the-badge&logo=vuedotjs&logoColor=9BA6C4)
+![JavaScript](https://img.shields.io/badge/JavaScript-0C1020?style=for-the-badge&logo=javascript&logoColor=9BA6C4)
+![React](https://img.shields.io/badge/React-0C1020?style=for-the-badge&logo=react&logoColor=9BA6C4)
 ![HTML5](https://img.shields.io/badge/HTML5-0C1020?style=for-the-badge&logo=html5&logoColor=9BA6C4)
 ![CSS3](https://img.shields.io/badge/CSS3-0C1020?style=for-the-badge&logo=css3&logoColor=9BA6C4)
-![React](https://img.shields.io/badge/React-0C1020?style=for-the-badge&logo=react&logoColor=9BA6C4)
-![Firebase](https://img.shields.io/badge/Firebase-0C1020?style=for-the-badge&logo=firebase&logoColor=9BA6C4)
 <br/>
 ![C++](https://img.shields.io/badge/C++-0C1020?style=for-the-badge&logo=cplusplus&logoColor=9BA6C4)
 ![PHP](https://img.shields.io/badge/PHP-0C1020?style=for-the-badge&logo=php&logoColor=9BA6C4)
